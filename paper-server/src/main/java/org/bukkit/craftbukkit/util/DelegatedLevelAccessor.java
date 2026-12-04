@@ -272,13 +272,13 @@ public abstract class DelegatedLevelAccessor implements WorldGenLevel {
 
 
     @Override
-    public Holder<Biome> getNoiseBiome(int quartX, int quartY, int quartZ) {
-        return this.delegate.getNoiseBiome(quartX, quartY, quartZ);
+    public Holder<Biome> getBiome(int quartX, int quartY, int quartZ) {
+        return this.delegate.getBiome(quartX, quartY, quartZ);
     }
 
     @Override
-    public Holder<Biome> getUncachedNoiseBiome(int quartX, int quartY, int quartZ) {
-        return this.delegate.getUncachedNoiseBiome(quartX, quartY, quartZ);
+    public Holder<Biome> getUncachedBiome(int quartX, int quartY, int quartZ) {
+        return this.delegate.getUncachedBiome(quartX, quartY, quartZ);
     }
 
     @Override

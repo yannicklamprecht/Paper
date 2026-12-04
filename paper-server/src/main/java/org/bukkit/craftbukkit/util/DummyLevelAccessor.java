@@ -159,7 +159,7 @@ public class DummyLevelAccessor implements WorldGenLevel {
     }
 
     @Override
-    public Holder<Biome> getUncachedNoiseBiome(int quartX, int quartY, int quartZ) {
+    public Holder<Biome> getUncachedBiome(int quartX, int quartY, int quartZ) {
         throw new UnsupportedOperationException("Not supported yet.");
     }
 
